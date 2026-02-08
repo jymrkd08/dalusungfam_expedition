@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dossier | Nigel Dalusung</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="cursor-glow"></div>
+    <nav><div class="logo-wrapper"><a href="index.html" class="logo">DALUSUNG<span>.</span></a></div></nav>
+    <div class="profile-container">
+        <div class="detail-wrapper">
+            <div class="detail-img"><img src="nigel.jpeg"></div>
+            <div class="detail-content">
+                <span class="p-role">THE BUNSO</span>
+                <h2 class="p-name">Nigel Dalusung</h2>
+                <p class="p-bday">DEPLOYMENT: November 16, 2020</p>
+                <p class="p-motto">"The smallest steps leave the deepest tracks."</p>
+                <p class="p-bio">As the youngest explorer, Nigel represents the future and the continued renewal of the family's energy...</p>
+                <a href="index.html" class="back-btn">← RETURN TO BASECAMP</a>
+            </div>
+        </div>
+    </div>
+    <script>
+        document.addEventListener('mousemove', (e) => {
+            const glow = document.getElementById('cursor-glow');
+            glow.style.left = e.clientX + 'px'; glow.style.top = e.clientY + 'px';
+        });
+    </script>
+</body>
+</html>
